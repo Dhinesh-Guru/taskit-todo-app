@@ -1,0 +1,24 @@
+{
+  "name": "taskit-todo-app",
+  "version": "1.0.0",
+  "description": "A premium, high-fidelity to-do application inspired by modern design styles.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx -y serve .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "keywords": [
+    "todo",
+    "productivity",
+    "premium-ui",
+    "taskit"
+  ],
+  "author": "John Doe",
+  "license": "ISC",
+  "devDependencies": {
+    "jsdom": "^24.1.0",
+    "vitest": "^1.6.0"
+  }
+}
